@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "care": {
+      "type": "http",
+      "url": "https://care.getnunubela.com/mcp"
+    }
+  }
+}

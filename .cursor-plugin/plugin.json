@@ -1,0 +1,33 @@
+{
+  "name": "care",
+  "displayName": "Care",
+  "version": "1.0.0",
+  "description": "Read the Apple Health data you choose to share from the Care iPhone app: daily summaries, sleep, heart rate, workouts, body metrics and day tags. Read-only, and only after you allow AI client access in Care.",
+  "author": {
+    "name": "NEBULA ERA LIMITED"
+  },
+  "publisher": "NEBULA ERA LIMITED",
+  "homepage": "https://getnunubela.com/care/",
+  "repository": "https://github.com/infyness/care-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "care",
+    "apple health",
+    "healthkit",
+    "health",
+    "sleep",
+    "heart rate",
+    "workouts",
+    "tags",
+    "nunubela",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "care",
+    "health",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
